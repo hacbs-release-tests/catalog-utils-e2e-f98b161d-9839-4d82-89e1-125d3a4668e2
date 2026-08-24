@@ -126,7 +126,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: download-sbom-files
-      image: quay.io/konflux-ci/release-service-utils@sha256:bfa1f595c6a03147b457ca9601e5ac53adbc5a33f6da25e90c9ef1a4deb2ba4b
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:29737d94d242d97998956ba11a82457ff15a6f8020206544c8caf6a06c1fc6ff
       computeResources:
         limits:
           memory: 1Gi
@@ -318,7 +318,7 @@ spec:
           exit 1
         fi
     - name: push-rpm-data-to-pyxis
-      image: quay.io/konflux-ci/release-service-utils@sha256:bfa1f595c6a03147b457ca9601e5ac53adbc5a33f6da25e90c9ef1a4deb2ba4b
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:29737d94d242d97998956ba11a82457ff15a6f8020206544c8caf6a06c1fc6ff
       computeResources:
         limits:
           memory: 1Gi
